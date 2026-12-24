@@ -74,11 +74,11 @@ export const manifesto = {
     ko: '하지만 이 숨 막히는 장엄함 뒤에는 깊은 취약성이 숨어 있습니다. 이 폭포를 감싸안은 대서양림(Mata Atlântica)은 한때 브라질 동부 해안 130만 제곱킬로미터 이상을 덮었으나, 오늘날 원래의 온전한 숲은 12% 미만만 남았습니다. 이구아수 국립공원은 이 고대 생태계가 내륙에 남긴 마지막 보루 중 하나입니다.',
   } satisfies T,
   p3: {
-    zh: '作为一家非盈利科普机构，我们建立本网站，不仅为了向您展示如何抵达这里，更为了邀请您成为这片土地的<strong>"守护者"</strong>。当您踏上这条约 1.5 公里的步道时，您不仅是一名游客，更是 1.3 亿年地质史的见证人，是无数濒危巨嘴鸟与美洲豹的隐形客。',
-    en: 'As a non-profit educational initiative, we built this website not merely to show you how to get here, but to invite you to become a <strong>guardian</strong> of this land. When you step onto this ~1.5-kilometre trail, you are not just a visitor — you are a witness to 130 million years of geological history, an invisible guest of countless endangered toucans and jaguars.',
-    es: 'Como iniciativa educativa sin fines de lucro, construimos este sitio web no solo para mostrarle cómo llegar, sino para invitarle a convertirse en un <strong>guardián</strong> de esta tierra. Cuando pise este sendero de 1,5 kilómetros, no será solo un visitante: será testigo de 130 millones de años de historia geológica, un huésped invisible de innumerables tucanes y jaguares amenazados.',
-    pt: 'Como iniciativa educacional sem fins lucrativos, construímos este site não apenas para mostrar como chegar, mas para convidá-lo a se tornar um <strong>guardião</strong> desta terra. Quando você pisar nesta trilha de 1,5 quilômetro, não será apenas um visitante — será testemunha de 130 milhões de anos de história geológica, um hóspede invisível de inúmeros tucanos e onças-pintadas ameaçados.',
-    ko: '비영리 교육 기관으로서 우리는 이 사이트를 단순히 오는 법을 알리기 위해 만든 것이 아니라, 당신이 이 땅의 <strong>수호자</strong>가 되기를 초대하기 위해 만들었습니다. 약 1.5km의 산책로를 걸을 때 당신은 관광객 그 이상이며, 1억 3천만 년 지질사의 증인이자 수많은 멸종위기 큰부리새와 재규어의 보이지 않는 손님입니다.',
+    zh: '作为独立旅游指南团队，我们建立本网站，不仅为了向您展示如何抵达这里，更为了邀请您成为这片土地的<strong>"守护者"</strong>。当您踏上这条约 1.5 公里的步道时，您不仅是一名游客，更是 1.3 亿年地质史的见证人，是无数濒危巨嘴鸟与美洲豹的隐形客。',
+    en: 'As a independent educational initiative, we built this website not merely to show you how to get here, but to invite you to become a <strong>guardian</strong> of this land. When you step onto this ~1.5-kilometre trail, you are not just a visitor — you are a witness to 130 million years of geological history, an invisible guest of countless endangered toucans and jaguars.',
+    es: 'Como iniciativa educativa independiente, construimos este sitio web no solo para mostrarle cómo llegar, sino para invitarle a convertirse en un <strong>guardián</strong> de esta tierra. Cuando pise este sendero de 1,5 kilómetros, no será solo un visitante: será testigo de 130 millones de años de historia geológica, un huésped invisible de innumerables tucanes y jaguares amenazados.',
+    pt: 'Como iniciativa educacional independente, construímos este site não apenas para mostrar como chegar, mas para convidá-lo a se tornar um <strong>guardião</strong> desta terra. Quando você pisar nesta trilha de 1,5 quilômetro, não será apenas um visitante — será testemunha de 130 milhões de anos de história geológica, um hóspede invisível de inúmeros tucanos e onças-pintadas ameaçados.',
+    ko: '독립 여행 가이드 팀으로서 우리는 이 사이트를 단순히 오는 법을 알리기 위해 만든 것이 아니라, 당신이 이 땅의 <strong>수호자</strong>가 되기를 초대하기 위해 만들었습니다. 약 1.5km의 산책로를 걸을 때 당신은 관광객 그 이상이며, 1억 3천만 년 지질사의 증인이자 수많은 멸종위기 큰부리새와 재규어의 보이지 않는 손님입니다.',
   } satisfies T,
   closing: {
     zh: '带走知识与震撼，留下纯净与尊重。<br/>让这片"大水"（I-Guazú）的轰鸣，能在未来的千百年里，继续在人类文明的边缘回荡。',
@@ -90,7 +90,7 @@ export const manifesto = {
   chip1: { zh: '世界自然遗产', en: 'World Heritage', es: 'Patrimonio Mundial', pt: 'Patrimônio Mundial', ko: '세계 자연유산' } satisfies T,
   chip2: { zh: '跨国大瀑布', en: 'Transnational Falls', es: 'Cataratas binacionales', pt: 'Cataratas binacionais', ko: '국경을 넘는 폭포' } satisfies T,
   chip3: { zh: '仅存 12% 原始雨林', en: 'Only 12% forest remains', es: 'Solo 12% de selva queda', pt: 'Apenas 12% da mata resta', ko: '원시림 12%만 잔존' } satisfies T,
-  chip4: { zh: '非盈利科普', en: 'Non-profit educational', es: 'Educativo sin fines de lucro', pt: 'Educacional sem fins lucrativos', ko: '비영리 교육' } satisfies T,
+  chip4: { zh: '自然科普', en: 'Nature education', es: 'Educación ambiental', pt: 'Educação ambiental', ko: '자연 교육' } satisfies T,
 };
 
 // ── Highlights ──
@@ -351,11 +351,11 @@ export const faq = {
   sectionNum: { zh: '官方访客指南', en: 'Official Visitor Guide', es: 'Guía Oficial del Visitante', pt: 'Guia Oficial do Visitante', ko: '공식 방문 가이드' } satisfies T,
   heading: { zh: '访客指南与<em class="text-[color:var(--color-emerald)]">常见问题</em>', en: 'Visitor Guide &<em class="text-[color:var(--color-emerald)]"> FAQ</em>', es: 'Guía del visitante &<em class="text-[color:var(--color-emerald)]"> preguntas frecuentes</em>', pt: 'Guia do visitante &<em class="text-[color:var(--color-emerald)]"> perguntas frequentes</em>', ko: '방문 가이드 및<em class="text-[color:var(--color-emerald)]"> 자주 묻는 질문</em>' } satisfies T,
   disclaimer: {
-    zh: '以下信息由 cataratasbrasil 非盈利科普团队根据公开资料整理，仅供访客参考。出行前请通过伊瓜苏国家公园官方网站核实最新政策。',
-    en: 'The following information has been compiled by the cataratasbrasil non-profit educational team from publicly available sources and is provided for visitor reference only. Please verify the latest policies on the official Iguaçu National Park website before your visit.',
-    es: 'La siguiente información ha sido recopilada por el equipo educativo sin fines de lucro de cataratasbrasil a partir de fuentes públicas y se proporciona solo como referencia. Por favor, verifique las políticas más recientes en el sitio web oficial del Parque Nacional do Iguaçu antes de su visita.',
-    pt: 'As informações a seguir foram compiladas pela equipe educacional sem fins lucrativos do cataratasbrasil a partir de fontes públicas e são fornecidas apenas para referência. Por favor, verifique as políticas mais recentes no site oficial do Parque Nacional do Iguaçu antes de sua visita.',
-    ko: '다음 정보는 cataratasbrasil 비영리 교육 팀이 공개 자료를 바탕으로 정리한 것으로, 방문 참고용입니다. 방문 전 이구아수 국립공원 공식 웹사이트에서 최신 정책을 반드시 확인하세요.',
+    zh: '以下信息由 cataratasbrasil 独立旅游指南团队根据公开资料整理，仅供访客参考。出行前请通过伊瓜苏国家公园官方网站核实最新政策。',
+    en: 'The following information has been compiled by the cataratasbrasil independent educational team from publicly available sources and is provided for visitor reference only. Please verify the latest policies on the official Iguaçu National Park website before your visit.',
+    es: 'La siguiente información ha sido recopilada por el equipo educativo independiente de cataratasbrasil a partir de fuentes públicas y se proporciona solo como referencia. Por favor, verifique las políticas más recientes en el sitio web oficial del Parque Nacional do Iguaçu antes de su visita.',
+    pt: 'As informações a seguir foram compiladas pela equipe educacional independente do cataratasbrasil a partir de fontes públicas e são fornecidas apenas para referência. Por favor, verifique as políticas mais recentes no site oficial do Parque Nacional do Iguaçu antes de sua visita.',
+    ko: '다음 정보는 cataratasbrasil 독립 여행 가이드 팀이 공개 자료를 바탕으로 정리한 것으로, 방문 참고용입니다. 방문 전 이구아수 국립공원 공식 웹사이트에서 최신 정책을 반드시 확인하세요.',
   } satisfies T,
   items: [
     {
