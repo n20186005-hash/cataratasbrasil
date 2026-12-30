@@ -551,10 +551,10 @@ export const privacy = {
   } satisfies T,
   h2_third: { zh: '第三方服务', en: 'Third-Party Services', es: 'Servicios de terceros', pt: 'Serviços de terceiros', ko: "외부 서비스" } satisfies T,
   p_third: {
-    zh: '我们的网站可能会使用第三方服务，例如谷歌地图（用于嵌入式地图和位置数据）、谷歌分析（用于流量分析）和 Unsplash（用于图片）。这些服务均有各自的隐私政策。',
-    en: 'Our website may use third-party services, such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies.',
-    es: 'Nuestro sitio web puede utilizar servicios de terceros, como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para imágenes). Estos servicios tienen sus propias políticas de privacidad.',
-    pt: 'Nosso site pode usar serviços de terceiros, como Google Maps (para mapas incorporados e dados de localização), Google Analytics (para análise de tráfego) e Unsplash (para imagens). Esses serviços têm suas próprias políticas de privacidade.', ko: "사이트는 지도와 위치 정보를 위한 Google 지도, 방문 통계를 위한 Google 애널리틱스, 이미지 제공을 위한 Unsplash 등의 외부 서비스를 이용할 수 있습니다. 각 서비스의 개인정보 처리방침이 별도로 적용됩니다.",
+    zh: '我们的网站可能会使用第三方服务，例如谷歌地图（用于嵌入式地图和位置数据）、谷歌分析（用于流量分析）和 Unsplash（用于图片）。这些服务均有各自的隐私政策。 当您点击 Viator 联盟链接时，Viator 会收到识别推荐来源的参数，并按其隐私政策处理在其网站上发生的活动与预订。本站不通过该链接收集付款信息。',
+    en: 'Our website may use third-party services, such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies. When you follow a Viator affiliate link, Viator receives referral identifiers and handles activity and bookings on its site under its privacy policy. This site does not collect payment details through that link.',
+    es: 'Nuestro sitio web puede utilizar servicios de terceros, como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para imágenes). Estos servicios tienen sus propias políticas de privacidad. Si abres un enlace de afiliación de Viator, Viator recibe los identificadores de referencia y trata la actividad y las reservas en su sitio según su política de privacidad. Este sitio no recoge datos de pago a través del enlace.',
+    pt: 'Nosso site pode usar serviços de terceiros, como Google Maps (para mapas incorporados e dados de localização), Google Analytics (para análise de tráfego) e Unsplash (para imagens). Esses serviços têm suas próprias políticas de privacidade. Ao seguir um link de afiliado da Viator, a Viator recebe os identificadores da indicação e trata a atividade e as reservas no próprio site, conforme sua política de privacidade. Este site não coleta dados de pagamento por esse link.', ko: "사이트는 지도와 위치 정보를 위한 Google 지도, 방문 통계를 위한 Google 애널리틱스, 이미지 제공을 위한 Unsplash 등의 외부 서비스를 이용할 수 있습니다. 각 서비스의 개인정보 처리방침이 별도로 적용됩니다. Viator 제휴 링크를 열면 Viator에 추천 경로 식별 정보가 전달됩니다. Viator 사이트에서의 활동과 예약은 해당 사이트의 개인정보 처리방침을 따릅니다. 이 사이트는 해당 링크를 통해 결제 정보를 수집하지 않습니다.",
   } satisfies T,
   h2_rights: { zh: '您的权利', en: 'Your Rights', es: 'Sus derechos', pt: 'Seus direitos', ko: "이용자의 권리" } satisfies T,
   p_rights: {
@@ -579,10 +579,11 @@ export const terms = {
   } satisfies T,
   h2_content: { zh: '内容使用', en: 'Content Usage', es: 'Uso del contenido', pt: 'Uso do conteúdo', ko: "콘텐츠 이용" } satisfies T,
   p_content: {
-    zh: '本网站所有内容仅供参考。我们是一家独立的第三方旅游信息网站，与任何旅游景点、政府机构或商业运营商均无关联。',
-    en: 'All content on this website is for informational purposes only. We are an independent third-party tourism information website and are not affiliated with any tourist attractions, government agencies, or commercial operators.',
-    es: 'Todo el contenido de este sitio web es solo para fines informativos. Somos un sitio web independiente de información turística de terceros y no estamos afiliados a ninguna atracción turística, agencia gubernamental u operador comercial.',
-    pt: 'Todo o conteúdo deste site é apenas para fins informativos. Somos um site independente de informações turísticas de terceiros e não temos vínculo com nenhuma atração turística, agência governamental ou operador comercial.', ko: "이 사이트의 모든 콘텐츠는 정보 제공을 위한 것입니다. 독립적인 여행 정보 사이트이며 관광지, 정부 기관이나 상업 운영사에 소속되어 있지 않습니다.",
+    zh: "本网站是独立的第三方旅游资讯网站，内容仅供参考。我们不代表景点、政府机构或旅行运营商。部分链接为联盟链接，通过这些链接预订，我们可能获得佣金。预订由链接指向的第三方网站处理，并适用该网站的条款。",
+    en: "We are an independent third-party travel information website. We do not represent attractions, government agencies, or tour operators. We may earn a commission when you book through an affiliate link. Bookings are handled by the third-party site under its own terms.",
+    es: "Somos un sitio independiente de información turística. No representamos a atracciones, organismos públicos ni operadores turísticos. Podemos recibir una comisión si reservas a través de un enlace de afiliación. El sitio de terceros gestiona las reservas bajo sus propias condiciones.",
+    pt: "Somos um site independente de informações turísticas. Não representamos atrações, órgãos públicos ou operadoras de turismo. Podemos receber uma comissão quando você reserva por um link de afiliado. O site de terceiros processa a reserva de acordo com seus próprios termos.",
+    ko: "이 사이트는 독립적인 여행 정보 사이트입니다. 관광지, 정부 기관이나 여행사를 대표하지 않습니다. 제휴 링크를 통해 예약하면 사이트가 수수료를 받을 수 있습니다. 예약은 외부 사이트에서 해당 사이트의 약관에 따라 처리합니다.",
   } satisfies T,
   h2_accuracy: { zh: '信息的准确性', en: 'Accuracy of Information', es: 'Exactitud de la información', pt: 'Precisão das informações', ko: "정보의 정확성" } satisfies T,
   p_accuracy: {
@@ -593,10 +594,11 @@ export const terms = {
   } satisfies T,
   h2_ip: { zh: '知识产权', en: 'Intellectual Property', es: 'Propiedad intelectual', pt: 'Propriedade intelectual', ko: "지식재산권" } satisfies T,
   p_ip: {
-    zh: '本网站设计和原创内容受版权保护。图片来自 Unsplash，并已获得其许可。Google 地图数据的使用符合 Google 的服务条款。',
-    en: 'The website design and original content are protected by copyright. Images are sourced from Unsplash under their license. Google Maps data is used in accordance with Google\'s Terms of Service.',
-    es: 'El diseño del sitio web y el contenido original están protegidos por derechos de autor. Las imágenes provienen de Unsplash bajo su licencia. Los datos de Google Maps se utilizan de acuerdo con los Términos de Servicio de Google.',
-    pt: 'O design do site e o conteúdo original são protegidos por direitos autorais. As imagens são provenientes do Unsplash sob sua licença. Os dados do Google Maps são usados de acordo com os Termos de Serviço do Google.', ko: "사이트 디자인과 자체 콘텐츠는 저작권의 보호를 받습니다. Unsplash 이미지는 해당 사용 조건을 따릅니다. Google 지도 데이터는 Google 서비스 약관에 따라 사용합니다.",
+    zh: "本网站设计及原创内容受版权保护，旅游路线示意图为本站原创。Unsplash 图片依其许可使用，其他图片请查看页面署名。Google 地图数据的使用符合 Google 的服务条款。",
+    en: "The website design and original content are protected by copyright, including the route-map illustration. Unsplash images are used under their license. See the credits on the relevant pages for other images. Google Maps data is used under Google’s Terms of Service.",
+    es: "El diseño y el contenido original del sitio están protegidos por derechos de autor, incluida la ilustración del mapa de rutas. Las imágenes de Unsplash se usan con su licencia. Consulta los créditos de las páginas correspondientes para las demás imágenes. Los datos de Google Maps se usan de acuerdo con las condiciones de Google.",
+    pt: "O design e o conteúdo original do site, incluindo a ilustração do mapa de roteiros, são protegidos por direitos autorais. As imagens do Unsplash seguem sua licença. Consulte os créditos nas páginas correspondentes para outras imagens. Os dados do Google Maps são usados conforme os Termos de Serviço do Google.",
+    ko: "사이트 디자인과 여행 지도 삽화를 포함한 자체 콘텐츠는 저작권의 보호를 받습니다. Unsplash 이미지는 해당 사용 조건을 따릅니다. 다른 이미지의 출처는 각 페이지의 표기를 확인하세요. Google 지도 데이터는 Google 서비스 약관에 따라 사용합니다.",
   } satisfies T,
   h2_liability: { zh: '责任限制', en: 'Limitation of Liability', es: 'Limitación de responsabilidad', pt: 'Limitação de responsabilidade', ko: "책임 제한" } satisfies T,
   p_liability: {

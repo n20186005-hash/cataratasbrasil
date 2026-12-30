@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680" width="640" height="680">
+  <defs>
+    <pattern id="paper" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#b39466" opacity=".18"/>
+    </pattern>
+    <pattern id="forest" width="30" height="26" patternUnits="userSpaceOnUse">
+      <path d="m5 21 7-13 7 13m-7-13v17m9-19 3-5 3 5" fill="none" stroke="#8da883" stroke-width="1.2" opacity=".58"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="680" rx="28" fill="#f8efda"/>
+  <rect width="640" height="680" rx="28" fill="url(#paper)"/>
+  <path d="M156 0C123 96 191 161 152 231S106 340 164 405c22 43 14 70 13 90-12 51-43 112-52 185" fill="none" stroke="#a6d6d3" stroke-width="42"/>
+  <path d="M177 495c38-22 76 4 120-14 46-18 59 39 110 38 53 0 31 62 80 79 52 20 78-3 153 11" fill="none" stroke="#a6d6d3" stroke-width="35"/>
+  <path d="M156 0C123 96 191 161 152 231S106 340 164 405c22 43 14 70 13 90-12 51-43 112-52 185M177 495c38-22 76 4 120-14 46-18 59 39 110 38 53 0 31 62 80 79 52 20 78-3 153 11" fill="none" stroke="#619e9c" stroke-width="2" opacity=".68"/>
+  <path d="M435 309c36-32 120-41 205-12v384H434c-18-40-19-65-44-97-27-49-19-95-19-144-5-57 23-104 64-131Z" fill="#e0e7ca"/>
+  <path d="M435 309c36-32 120-41 205-12v384H434c-18-40-19-65-44-97-27-49-19-95-19-144-5-57 23-104 64-131Z" fill="url(#forest)"/>
+  <path d="M407 519c53 0 31 62 80 79 52 20 78-3 153 11" fill="none" stroke="#a6d6d3" stroke-width="34"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 9">
+    <path d="M256 371Q249 310 256 259T234 125" stroke="#85401f"/>
+    <path d="M422 357Q474 404 502 487T560 575" stroke="#256144"/>
+    <path d="M218 452 201 481Q235 469 273 462" stroke="#155c79"/>
+    <path d="M401 331 416 305Q381 284 354 257" stroke="#8b3d64"/>
+    <path d="M463 380Q496 412 523 447T574 531" stroke="#664996"/>
+  </g>
+  <g fill="#183d35" font-family="system-ui,sans-serif" font-weight="650">
+    <text x="232" y="57" font-size="26">Foz do Iguaçu</text>
+    <text x="48" y="165" font-size="19">Paraguai</text>
+    <text x="31" y="579" font-size="19">Argentina</text>
+    <text x="460" y="125" font-size="23">Brasil</text>
+    <text x="54" y="275" font-size="18">Rio Paraná</text>
+    <text x="268" y="544" font-size="18">Rio Iguaçu</text>
+    <text x="445" y="650" font-size="18">Cataratas do Iguaçu</text>
+    <text x="569" y="65" font-size="22">N</text>
+    <path d="m577 75-9 22 9-4 9 4Z"/>
+  </g>
+  <g fill="#fffaf0" font-family="system-ui,sans-serif" font-size="15" font-weight="750" text-anchor="middle" dominant-baseline="central">
+    <g><g fill="#85401f"><circle cx="256" cy="371" r="17"/><circle cx="256" cy="259" r="17"/><circle cx="234" cy="125" r="17"/></g><text x="256" y="371">1A</text><text x="256" y="259">1B</text><text x="234" y="125">1C</text></g>
+    <g><g fill="#256144"><circle cx="422" cy="357" r="17"/><circle cx="502" cy="487" r="17"/><circle cx="560" cy="575" r="17"/></g><text x="422" y="357">2A</text><text x="502" y="487">2B</text><text x="560" y="575">2C</text></g>
+    <g><g fill="#155c79"><circle cx="218" cy="452" r="17"/><circle cx="201" cy="482" r="17"/><circle cx="273" cy="462" r="17"/></g><text x="218" y="452">3A</text><text x="201" y="482">3B</text><text x="273" y="462">3C</text></g>
+    <g><g fill="#8b3d64"><circle cx="401" cy="331" r="17"/><circle cx="416" cy="305" r="17"/><circle cx="354" cy="257" r="17"/></g><text x="401" y="331">4A</text><text x="416" y="305">4B</text><text x="354" y="257">4C</text></g>
+    <g><g fill="#664996"><circle cx="463" cy="380" r="17"/><circle cx="523" cy="447" r="17"/><circle cx="574" cy="531" r="17"/></g><text x="463" y="380">5A</text><text x="523" y="447">5B</text><text x="574" y="531">5C</text></g>
+  </g>
+</svg>

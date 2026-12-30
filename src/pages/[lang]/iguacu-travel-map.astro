@@ -1,0 +1,303 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import { LANGUAGES, type Lang } from '../../i18n/utils';
+import { guidedTour, mapRoutes, parkTickets, travelMap, travelMapSlug } from '../../i18n/travel-map';
+
+export function getStaticPaths() {
+  return LANGUAGES.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const copy = travelMap[lang];
+const [mapLabel, indexLabel, tipsLabel, faqLabel, officialLabel, homeLabel] = copy.labels;
+const [bookingTitle, bookingDetails, bookingCTA, disclosure, parkCTA] = copy.booking;
+const codes = ['A', 'B', 'C'];
+const routes = copy.routes.map((route, index) => ({
+  ...route,
+  ...mapRoutes[index],
+  number: index + 1,
+  stops: route.stops.map(([name, visit], stopIndex) => ({
+    name,
+    visit,
+    code: `${index + 1}${codes[stopIndex]}`,
+    ...mapRoutes[index].stops[stopIndex],
+  })),
+}));
+
+const tipsSources = [
+  ['Simepar', 'https://www.simepar.br/simepar/'],
+  ['Gov.br', 'https://www.gov.br/pt-br/servicos/obter-visto-para-viajar-ao-brasil'],
+  ['Parque das Aves · 120', 'https://www.parquedasaves.com.br/planeje-sua-visita/como-chegar/'],
+  ['Gov.br · 190 / 192', 'https://www.gov.br/mcom/pt-br/noticias/2026/setembro/emergencia-voce-sabe-para-quem-ligar-quando-precisa-de-ajuda'],
+];
+---
+<BaseLayout lang={lang} title={copy.title} description={copy.description}>
+  <div class="map-nav"><Nav lang={lang} languageSuffix={`${travelMapSlug}/`} /></div>
+  <main class="map-page">
+    <header class="map-header">
+      <a class="link-underline" href={`/${lang}/`}>{homeLabel}</a>
+      <h1>{copy.heading}</h1>
+      <p>{copy.intro}</p>
+    </header>
+
+    <section class="map-overview" aria-label={mapLabel}>
+      <figure>
+        <img src="/iguacu-travel-map.svg" alt={mapLabel} width="640" height="680" decoding="async" />
+        <figcaption>{copy.mapNote}</figcaption>
+      </figure>
+      <nav class="route-index" aria-labelledby="route-index-label">
+        <h2 id="route-index-label">{indexLabel}</h2>
+        {routes.map((route) => (
+          <div class="index-group" style={`--route-color:${route.color}`}>
+            <h3><a href={`#${route.key}`}><span class="route-code">{route.number}</span> {route.name}</a></h3>
+            <ul>
+              {route.stops.map((stop) => (
+                <li><a href={`#stop-${stop.code}`}><span class="stop-code">{stop.code}</span> {stop.name}</a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </nav>
+    </section>
+
+    <div class="itineraries">
+      {routes.map((route) => (
+        <section class="route-panel" id={route.key} style={`--route-color:${route.color}`}>
+          <h2><span class="route-code">{route.number}</span> {route.name}</h2>
+          <p class="route-plan">{route.plan}</p>
+          <ol class="stops">
+            {route.stops.map((stop) => (
+              <li id={`stop-${stop.code}`}>
+                <h3>
+                  <span class="stop-code">{stop.code}</span>
+                  {stop.path ? <a class="link-underline" href={`/${lang}/${stop.path}/`}>{stop.name}</a> : stop.name}
+                </h3>
+                <p>{stop.visit}</p>
+                <a class="source" href={stop.official}>{officialLabel} ↗</a>
+              </li>
+            ))}
+          </ol>
+          <p>{route.advice}</p>
+          {route.key === 'falls' && (
+            <aside class="booking" aria-labelledby="guided-tour-heading">
+              <a class="source park-link" href={parkTickets}>{parkCTA} ↗</a>
+              <h3 id="guided-tour-heading">{bookingTitle}</h3>
+              <p>{bookingDetails}</p>
+              <a class="booking-button" href={guidedTour} rel="sponsored noreferrer" aria-describedby="guided-tour-disclosure">{bookingCTA} ↗</a>
+              <p id="guided-tour-disclosure" class="booking-disclosure">{disclosure}</p>
+            </aside>
+          )}
+        </section>
+      ))}
+    </div>
+
+    <section class="route-panel page-section" aria-labelledby="map-tips">
+      <h2 id="map-tips">{tipsLabel}</h2>
+      <dl class="tips">
+        {copy.tips.map(([name, tip], index) => (
+          <div>
+            <dt>{name}</dt>
+            <dd>{tip} <a class="source" href={tipsSources[index][1]}>{tipsSources[index][0]} ↗</a></dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="route-panel page-section" aria-labelledby="map-faq">
+      <h2 id="map-faq">{faqLabel}</h2>
+      {copy.faq.map(([question, answer]) => (
+        <details>
+          <summary>{question}</summary>
+          <p>{answer}</p>
+        </details>
+      ))}
+    </section>
+  </main>
+  <Footer lang={lang} showAttraction={false} />
+</BaseLayout>
+
+<style>
+  .map-page {
+    width: min(100%, 72rem);
+    margin-inline: auto;
+    padding: 6rem clamp(.9rem, 4vw, 2.5rem) 4rem;
+    color: #20443b;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .map-header {
+    max-width: 50rem;
+    margin-block-end: 1.75rem;
+  }
+
+  .map-header h1 {
+    margin-block: .6rem;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5.4vw, 4rem);
+    line-height: 1.12;
+  }
+
+  .map-overview {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  figure { margin: 0; }
+
+  figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1.25rem;
+  }
+
+  figcaption { margin: .6rem .15rem 0; }
+
+  .route-index, .route-panel {
+    min-width: 0;
+    padding: clamp(1rem, 3vw, 2rem);
+    border: 1px solid #dbded0;
+    border-radius: 1.25rem;
+    background: #fffdf7;
+  }
+
+  .route-index h2, .route-panel h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3vw, 2.15rem);
+    line-height: 1.25;
+  }
+
+  .index-group { margin-block-start: 1rem; }
+
+  .index-group h3 a, .stops h3 {
+    display: flex;
+    align-items: baseline;
+    gap: .55rem;
+  }
+
+  .index-group h3, .route-panel h3, .tips dt { font-weight: 700; }
+
+  .index-group ul {
+    margin: .18rem 0 0 .2rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .index-group li a {
+    display: flex;
+    align-items: baseline;
+    gap: .55rem;
+    min-block-size: 2.125rem;
+    padding-block: .2rem;
+    line-height: 1.4;
+  }
+
+  .index-group a, .source {
+    text-decoration: underline;
+    text-underline-offset: .18em;
+  }
+
+  .route-code, .stop-code {
+    flex: none;
+    display: inline-block;
+    min-width: 1.65em;
+    border-radius: .32rem;
+    text-align: center;
+    font-weight: 750;
+    line-height: 1.4;
+  }
+
+  .route-code { color: #fffaf0; background: var(--route-color); }
+  .stop-code { color: var(--route-color); }
+
+  .itineraries {
+    display: grid;
+    gap: 1.25rem;
+    margin-block-start: 2rem;
+  }
+
+  .route-panel[id], .stops li[id] { scroll-margin-top: 5.25rem; }
+
+  .route-plan {
+    margin-block: .65rem 1rem;
+    font-weight: 600;
+  }
+
+  .stops {
+    margin: 0 0 1.15rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .stops li {
+    padding-block: .8rem;
+    border-top: 1px solid #e2e5dc;
+  }
+
+  .stops p { margin-block: .2rem; }
+
+  .source { color: #225d48; }
+
+  .booking {
+    margin-block-start: 1.4rem;
+    padding: clamp(.85rem, 3vw, 1.5rem);
+    background: #eaf1e5;
+    border-radius: .85rem;
+  }
+
+  .park-link { display: inline-block; margin-block-end: .65rem; }
+
+  .booking-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 64px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-block: .8rem .4rem;
+    padding: .65rem 1rem;
+    border-radius: .75rem;
+    color: #fffdf7;
+    background: #1d5040;
+    font-weight: 750;
+    text-align: center;
+  }
+
+  .booking-button:hover { background: #153c30; }
+  .booking-disclosure { color: #294b3f; }
+
+  .page-section { margin-block-start: 1.25rem; }
+
+  .tips > div { margin-block-start: .9rem; }
+  .tips dd { margin: .15rem 0 0; }
+
+  details {
+    border-top: 1px solid #e2e5dc;
+    margin-block-start: .65rem;
+  }
+
+  summary {
+    min-block-size: 3rem;
+    padding-block: .55rem;
+    cursor: pointer;
+    font-weight: 650;
+  }
+
+  .map-page :is(a, summary):focus-visible {
+    outline: 3px solid #85401f;
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 51rem) {
+    .map-overview { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+  }
+
+  @media (max-width: 23rem) {
+    .map-nav :global(header > div) { padding-inline: .65rem; }
+    .map-nav :global(.lang-btn) { padding-inline: .37rem; }
+  }
+</style>

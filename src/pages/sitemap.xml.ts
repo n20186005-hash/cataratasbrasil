@@ -1,11 +1,13 @@
 import places from '../data/explore.json';
 import type { APIRoute } from 'astro';
 import { LANGUAGES } from '../i18n/utils';
+import { travelMapSlug } from '../i18n/travel-map';
 import { guideSlugs } from '../i18n/visit-guides';
 
 export const GET: APIRoute = ({ site }) => {
   const urls = LANGUAGES.flatMap((lang) => [
     new URL(`/${lang}/`, site),
+    new URL(`/${lang}/${travelMapSlug}/`, site),
     ...places.map((place) => new URL(`/${lang}/explore/${place.slug}/`, site)),
     ...guideSlugs.map((slug) => new URL(`/${lang}/${slug}/`, site)),
   ]);
